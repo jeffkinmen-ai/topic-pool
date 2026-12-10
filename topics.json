@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T13:07+08:00",
+ "updated": "2026-12-10T13:20+08:00",
  "days_of_data": 1,
  "topics": [
   {
    "topic": "金馬 獎",
-   "score": 2.17,
+   "score": 2.15,
    "sources": [
     "trends",
     "wikipedia"
@@ -17,7 +17,7 @@
   },
   {
    "topic": "林昱珉",
-   "score": 1.61,
+   "score": 1.58,
    "sources": [
     "news",
     "trends"
@@ -42,7 +42,7 @@
   },
   {
    "topic": "黃仁勳",
-   "score": 1.11,
+   "score": 1.13,
    "sources": [
     "news",
     "wikipedia"
@@ -54,7 +54,7 @@
    "rank": 4
   },
   {
-   "topic": "台灣高鐵",
+   "topic": "楊 理博",
    "score": 0.95,
    "sources": [
     "trends"
@@ -78,7 +78,7 @@
    "rank": 6
   },
   {
-   "topic": "【Hot台股】技嘉爆量重挫8%持續破底...網憂「已經跌掉40%了」 分析師：大戶落跑中",
+   "topic": "快訊／高雄里長當選人…遭9惡煞「夜襲往死裡打」搶救中",
    "score": 0.95,
    "sources": [
     "news"
@@ -90,7 +90,7 @@
    "rank": 7
   },
   {
-   "topic": "金像電",
+   "topic": "台灣高鐵",
    "score": 0.93,
    "sources": [
     "trends"
@@ -114,7 +114,7 @@
    "rank": 9
   },
   {
-   "topic": "快訊／高雄里長當選人…遭9惡煞「夜襲往死裡打」搶救中",
+   "topic": "沈伯洋直播政治獻金爭議 徐巧芯：問題在「雙重標準」",
    "score": 0.93,
    "sources": [
     "news"
@@ -126,6 +126,18 @@
    "rank": 10
   },
   {
+   "topic": "金像電",
+   "score": 0.91,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 11
+  },
+  {
    "topic": "任志强批评党媒姓党事件",
    "score": 0.91,
    "sources": [
@@ -135,10 +147,10 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 11
+   "rank": 12
   },
   {
-   "topic": "沈伯洋直播政治獻金爭議 徐巧芯：問題在「雙重標準」",
+   "topic": "2縣市大雨特報！雨一路下到週六 專家估：下週「大範圍強冷空氣」南潰",
    "score": 0.91,
    "sources": [
     "news"
@@ -147,18 +159,6 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
-   "rank": 12
-  },
-  {
-   "topic": "台股量縮下跌343點失守39000點的最新股市分析與外資動向",
-   "score": 0.89,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
    "rank": 13
   },
   {
@@ -174,7 +174,7 @@
    "rank": 14
   },
   {
-   "topic": "已訂機票能免召？2027教召梯次、人數雙增加　8大重點一次看",
+   "topic": "賈永婕閨密岳啟儒挺沈伯洋！被問為何倒戈　曝10年前就變「深藍覺醒者」",
    "score": 0.89,
    "sources": [
     "news"
@@ -186,7 +186,7 @@
    "rank": 15
   },
   {
-   "topic": "南電",
+   "topic": "台股量縮下跌343點失守39000點的最新股市分析與外資動向",
    "score": 0.87,
    "sources": [
     "trends"
@@ -210,7 +210,7 @@
    "rank": 17
   },
   {
-   "topic": "5億詐團首腦收押禁見！他辯：和妻吵架去台南找「七辣」 泡溫泉被破門",
+   "topic": "獨／5億詐團首腦爽交保...一度潛逃落網了！中院將緊急開庭收押機率高",
    "score": 0.87,
    "sources": [
     "news"
@@ -222,7 +222,7 @@
    "rank": 18
   },
   {
-   "topic": "手指虎",
+   "topic": "南電",
    "score": 0.85,
    "sources": [
     "trends"
@@ -246,7 +246,7 @@
    "rank": 20
   },
   {
-   "topic": "賈永婕閨密岳啟儒挺沈伯洋！被問為何倒戈　曝10年前就變「深藍覺醒者」",
+   "topic": "半年內7教師離世 朝野立委要求教育部專案調查",
    "score": 0.85,
    "sources": [
     "news"
@@ -258,6 +258,18 @@
    "rank": 21
   },
   {
+   "topic": "手指虎",
+   "score": 0.83,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 22
+  },
+  {
    "topic": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則",
    "score": 0.83,
    "sources": [
@@ -267,18 +279,6 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
-   "rank": 22
-  },
-  {
-   "topic": "税",
-   "score": 0.81,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
    "rank": 23
   },
   {
@@ -306,7 +306,7 @@
    "rank": 25
   },
   {
-   "topic": "yana jackson",
+   "topic": "税",
    "score": 0.79,
    "sources": [
     "trends"
@@ -342,7 +342,20 @@
    "rank": 28
   },
   {
-   "topic": "米津玄師演唱會",
+   "topic": "郭泓志",
+   "score": 0.78,
+   "sources": [
+    "news",
+    "wikipedia"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
+   "rank": 29
+  },
+  {
+   "topic": "yana jackson",
    "score": 0.77,
    "sources": [
     "trends"
@@ -351,10 +364,10 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "懶人包 / 知識科普",
-   "rank": 29
+   "rank": 30
   },
   {
-   "topic": "2縣市大雨特報！雨一路下到週六專家估：下週「大範圍強冷空氣」南潰| 生活",
+   "topic": "新北市長選贏、現任議員掉4席 主委黃志雄請辭負政治責任",
    "score": 0.77,
    "sources": [
     "news"
@@ -363,7 +376,7 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
-   "rank": 30
+   "rank": 31
   },
   {
    "topic": "梁傑財遇害案",
@@ -375,23 +388,10 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 31
-  },
-  {
-   "topic": "郭泓志",
-   "score": 0.76,
-   "sources": [
-    "news",
-    "wikipedia"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
    "rank": 32
   },
   {
-   "topic": "NBA》林書豪發文悼念遇襲華人廚師「我們在他身上看到自己的影子」",
+   "topic": "防川普投顧炒股？ 美眾院通過「禁止總統買股票」",
    "score": 0.76,
    "sources": [
     "news"
@@ -403,7 +403,7 @@
    "rank": 33
   },
   {
-   "topic": "禁止總統買股票！美眾院296:126通過法案　川普還沒點頭",
+   "topic": "紐約華裔女全裸陳屍按摩店！遭性侵狂刺77刀 2根手指幾乎砍斷",
    "score": 0.74,
    "sources": [
     "news"
@@ -427,7 +427,7 @@
    "rank": 35
   },
   {
-   "topic": "東京JR馬喰町命案 陸男大生嫌犯母親赴日被追訪！哽咽稱「心很痛」",
+   "topic": "川普稱遭毆死華裔廚師在台灣有親屬 林佳龍證實已提供協助",
    "score": 0.72,
    "sources": [
     "news"
@@ -451,7 +451,7 @@
    "rank": 37
   },
   {
-   "topic": "台灣排名曝光！全球生育率最高和最低國家 非洲PK東亞",
+   "topic": "東京JR馬喰町命案 陸男大生嫌犯母親赴日被追訪！哽咽稱「心很痛」",
    "score": 0.7,
    "sources": [
     "news"
@@ -475,18 +475,6 @@
    "rank": 39
   },
   {
-   "topic": "賺了台積電股息賠了價差！魏哲家一家3個月蒸發18億元 大股東縮水3638億元",
-   "score": 0.68,
-   "sources": [
-    "news"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 40
-  },
-  {
    "topic": "兰香如故",
    "score": 0.66,
    "sources": [
@@ -496,6 +484,18 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 40
+  },
+  {
+   "topic": "賺了台積電股息賠了價差！魏哲家一家3個月蒸發18億元 大股東縮水3638億元",
+   "score": 0.66,
+   "sources": [
+    "news"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
    "rank": 41
   },
   {
@@ -535,7 +535,7 @@
    "rank": 44
   },
   {
-   "topic": "亞股又V轉！韓股漲逾2％ 日經翻紅漲逾550點",
+   "topic": "Fed升息一碼！台指期夜盤漲逾千點　美股費半收高近300點",
    "score": 0.62,
    "sources": [
     "news"
@@ -559,7 +559,7 @@
    "rank": 46
   },
   {
-   "topic": "知名成人網站公開 2026 年度搜尋排行！《GTA6》露西亞成功上榜、里昂成唯一登榜男角",
+   "topic": "《潛水員戴夫》哥吉拉DLC限時免費至12月底 家機版玩家須手動領取",
    "score": 0.6,
    "sources": [
     "news"
@@ -583,7 +583,7 @@
    "rank": 48
   },
   {
-   "topic": "The Game Awards 2026 入圍名單揭曉！《GTA6》8 項提名領跑，與《007：初露鋒芒》、《惡靈古堡：安魂曲》、《薩爾達傳說：時之笛》等強作角逐年度最佳遊戲",
+   "topic": "知名成人網站公開 2026 年度搜尋排行！《GTA6》露西亞成功上榜、里昂成唯一登榜男角",
    "score": 0.59,
    "sources": [
     "news"
@@ -607,7 +607,7 @@
    "rank": 50
   },
   {
-   "topic": "以964為基礎、車身訂製手繪茉莉花，Singer發表911「Jasmine in Bloom」 - U-CAR新聞",
+   "topic": "The Game Awards 2026 入圍名單揭曉！《GTA6》8 項提名領跑，與《007：初露鋒芒》、《惡靈古堡：安魂曲》、《薩爾達傳說：時之笛》等強作角逐年度最佳遊戲",
    "score": 0.57,
    "sources": [
     "news"
@@ -631,7 +631,7 @@
    "rank": 52
   },
   {
-   "topic": "日本人氣 YouTube 短篇動畫改編塔防 RPG《混血萬事屋 鏡像衝擊》於手機雙平台推出",
+   "topic": "以964為基礎、車身訂製手繪茉莉花，Singer發表911「Jasmine in Bloom」 - U-CAR新聞",
    "score": 0.55,
    "sources": [
     "news"
@@ -655,18 +655,6 @@
    "rank": 54
   },
   {
-   "topic": "蕭淑慎無預警宣布要離婚！怒控小15歲尪耍無賴 135字全文曝光",
-   "score": 0.53,
-   "sources": [
-    "news"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 55
-  },
-  {
    "topic": "玫瑰戰爭 (無綫電視劇)",
    "score": 0.51,
    "sources": [
@@ -676,6 +664,18 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 55
+  },
+  {
+   "topic": "蕭淑慎宣布要離婚 暗批另一半耍無賴「恐嚇律師不准接案」",
+   "score": 0.51,
+   "sources": [
+    "news"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
    "rank": 56
   },
   {
@@ -691,7 +691,7 @@
    "rank": 57
   },
   {
-   "topic": "曾為22億上法院！女星離婚20年「突喊話前夫」哭喊對不起：我會等你",
+   "topic": "賈永婕曝光台北101跨年片！蔡康永感性獻聲：忙著追一個還沒實現的夢",
    "score": 0.49,
    "sources": [
     "news"
@@ -799,7 +799,7 @@
    "rank": 66
   },
   {
-   "topic": "羽球年終賽》直落二拍落中國一姐！ 日本美少女宮崎友花奪生涯首勝",
+   "topic": "MLB／美媒評選10大爛合約 洛磯布萊恩第1、道奇塔克也入榜",
    "score": 0.4,
    "sources": [
     "news"
