@@ -16,7 +16,7 @@ SOURCE_BONUS = 0.25    # 每多一個來源,+25%
 STREAK_BONUS = 0.05    # 每連續上榜一天,+5%
 SPIKE_PENALTY = 0.9    # 只出現單日,×0.9
 SIM_THRESHOLD = 0.8    # 合併相似度門檻
-TOP_N = 50
+TOP_N = 100
 
 SUGGEST = {
     "wikipedia": "歷史冷知識 / 知識科普",
