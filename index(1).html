@@ -131,17 +131,19 @@ button:focus-visible,input:focus-visible,select:focus-visible,.row:focus-visible
     $("meta").textContent="";
   }
 
+  var DEFAULT_REPO="y94s83xu3/topic-pool";
   function init(){
-    var saved=store("lazyyt.repo"); if(saved) $("repo").value=saved;
+    var saved=store("lazyyt.repo"); $("repo").value=saved||DEFAULT_REPO;
     var tried;
     if(location.protocol.indexOf("http")===0){
       tried=load("topics.json").then(setData);
     } else tried=Promise.reject();
     tried.catch(function(){
-      if($("repo").value){ return loadFromRepo($("repo").value.trim()).then(setData); }
+      return loadFromRepo($("repo").value.trim()||DEFAULT_REPO).then(setData);
+    }).catch(function(e){
       $("setup").open=true;
-      fail("還沒有資料。請在上方「資料來源設定」填入 GitHub 帳號/專案名，再按載入。");
-    }).catch(function(e){ fail("載入失敗："+(e&&e.message||"未知錯誤")+"。請確認專案是 Public，且 Actions 已成功跑過一次。"); });
+      fail("載入失敗："+(e&&e.message||"未知錯誤")+"。請確認專案是 Public，且 Actions 已成功跑過一次。");
+    });
   }
 
   $("load").onclick=function(){
