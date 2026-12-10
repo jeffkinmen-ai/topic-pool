@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>腳本與鉤子｜懶人 YT 導演</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#f2f5f7; --card:#ffffff; --ink:#14202b; --muted:#5d6b78; --line:#d9e0e6;
+  --accent:#0f766e; --accent-soft:#d5efeb; color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0f161c; --card:#17212a; --ink:#e6edf3; --muted:#93a3b1; --line:#27333e;
+    --accent:#3cc4b6; --accent-soft:#143a38; color-scheme: dark; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.6}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 60px}
+h1{font-size:1.35rem;margin:8px 0 2px}
+.sub{color:var(--muted);font-size:.88rem;margin:0 0 14px}
+a{color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
+label{display:block;font-size:.88rem;font-weight:600;margin:10px 0 4px}
+label:first-child{margin-top:0}
+input[type=text],select,textarea{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--line);
+  border-radius:8px;background:var(--card);color:var(--ink)}
+textarea{resize:vertical}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+.hint{color:var(--muted);font-size:.82rem;margin-top:3px}
+button{font:inherit;padding:9px 16px;border-radius:8px;border:1px solid var(--accent);
+  background:var(--accent);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--accent)}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+pre{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:.9rem;margin:0;
+  max-height:60vh;overflow:auto;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px}
+.steps{margin:8px 0 0;padding-left:1.2em;font-size:.9rem}
+.toast{position:fixed;top:12px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);
+  padding:8px 14px;border-radius:8px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.show{opacity:1}
+@media (prefers-reduced-motion: reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>腳本與鉤子</h1>
+  <p class="sub">填好設定，工具幫你寫出一份完整指令，貼到 Claude 或 ChatGPT，就能得到 Shorts 的鉤子、旁白、標題和縮圖文案。 <a href="index.html">回話題池</a></p>
+
+  <div class="card">
+    <label for="topic">主題</label>
+    <input type="text" id="topic" placeholder="例如：颱風假">
+
+    <div class="grid">
+      <div>
+        <label for="type">影片類型</label>
+        <select id="type">
+          <option>知識科普</option><option>歷史冷知識</option><option>懶人包</option>
+          <option>故事解說</option><option>開箱評測</option><option>榜單 Top10</option><option>Vlog 風</option>
+        </select>
+      </div>
+      <div>
+        <label for="tone">語氣</label>
+        <select id="tone">
+          <option>輕鬆</option><option>專業</option><option>毒舌</option><option>溫暖</option><option>懸疑</option>
+        </select>
+      </div>
+      <div>
+        <label for="len">影片長度</label>
+        <select id="len">
+          <option value="30">30 秒</option><option value="45" selected>45 秒</option><option value="60">60 秒</option>
+        </select>
+      </div>
+      <div>
+        <label for="hook">鉤子類型</label>
+        <select id="hook">
+          <option>提問型</option><option>反常識型</option><option>懸念型</option><option>數字型</option>
+          <option>警告型</option><option>利益型</option><option>對比型</option><option>故事型</option>
+          <option>挑戰型</option><option>結論先行型</option><option>共鳴型</option><option>揭秘型</option>
+        </select>
+      </div>
+    </div>
+
+    <label for="aud">目標觀眾</label>
+    <input type="text" id="aud" value="台灣 18～35 歲，習慣滑短影音">
+
+    <label for="persona">頻道人設（選填）</label>
+    <input type="text" id="persona" placeholder="例如：愛吐槽的歷史宅">
+
+    <label for="angle">我的獨特觀點（選填，但建議填）</label>
+    <textarea id="angle" rows="3" placeholder="你對這個話題的看法、親身經驗、想吐槽或想強調的點"></textarea>
+    <div class="hint">YouTube 對重複、缺乏原創的 AI 內容會限制營利。放進你自己的觀點，是最有效的差異化。</div>
+
+    <div class="acts">
+      <button id="gen">產生指令</button>
+    </div>
+  </div>
+
+  <div class="card" id="out" hidden>
+    <strong>貼到 Claude 或 ChatGPT 的指令</strong>
+    <div class="hint" id="info"></div>
+    <pre id="prompt"></pre>
+    <div class="acts">
+      <button id="copy">複製指令</button>
+      <button class="ghost" id="dl">下載成文字檔</button>
+    </div>
+    <ol class="steps">
+      <li>按「複製指令」，貼到 AI 對話框送出。</li>
+      <li>挑一個鉤子，檢查「查證清單」裡的事實是否正確。</li>
+      <li>補上你自己的觀點，再用聲音錄成旁白，或交給 TTS。</li>
+    </ol>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  var $ = function(id){return document.getElementById(id)};
+  var KEY = "lazyyt.scriptForm";
+  var RANGE = {30:[110,150,3], 45:[165,225,4], 60:[220,300,5]};
+
+  function store(k,v){try{ if(v===undefined) return localStorage.getItem(k); localStorage.setItem(k,v);}catch(e){return null}}
+  function toast(t){var el=$("toast");el.textContent=t;el.classList.add("show");setTimeout(function(){el.classList.remove("show")},1800)}
+
+  var FIELDS=["type","tone","len","hook","aud","persona","angle"];
+
+  function restore(){
+    var saved={}; try{saved=JSON.parse(store(KEY)||"{}")}catch(e){}
+    FIELDS.forEach(function(f){ if(saved[f]!==undefined) $(f).value=saved[f]; });
+    var q=new URLSearchParams(location.search);
+    var topic=q.get("topic"), type=q.get("type");
+    if(!topic){
+      try{ var sel=JSON.parse(store("lazyyt.selectedTopic")||"null"); if(sel){topic=sel.topic; type=type||String(sel.suggested_type||"").split("/")[0].trim();} }catch(e){}
+    }
+    if(topic) $("topic").value=topic;
+    if(type){ var opts=[].map.call($("type").options,function(o){return o.value});
+      if(opts.indexOf(type)>=0) $("type").value=type; }
+  }
+  function save(){
+    var o={}; FIELDS.forEach(function(f){o[f]=$(f).value}); store(KEY,JSON.stringify(o));
+  }
+
+  function build(){
+    var topic=$("topic").value.trim();
+    if(!topic){toast("請先填主題");$("topic").focus();return null}
+    var len=$("len").value, r=RANGE[len];
+    var angle=$("angle").value.trim(), persona=$("persona").value.trim();
+    var L=[];
+    L.push("你是專門製作台灣 YouTube Shorts 的腳本編劇。請為下面的主題寫一支直式短影音腳本。");
+    L.push("");
+    L.push("【基本設定】");
+    L.push("- 主題："+topic);
+    L.push("- 影片類型："+$("type").value);
+    L.push("- 目標觀眾："+($("aud").value.trim()||"一般大眾"));
+    L.push("- 語氣："+$("tone").value);
+    L.push("- 長度："+len+" 秒，旁白約 "+r[0]+"～"+r[1]+" 字（口語每秒約 4～5 字）");
+    L.push("- 偏好的鉤子類型："+$("hook").value);
+    if(persona) L.push("- 頻道人設："+persona);
+    L.push("- 我的獨特觀點："+(angle||"（沒有提供，請在腳本中留出「[我的觀點]」位置讓我補上）"));
+    L.push("");
+    L.push("【請依序輸出】");
+    L.push("1. 開頭鉤子：給 3 個版本，每個 15 字內，必須在前 3～5 秒抓住注意力。其中至少 1 個使用「"+$("hook").value+"」。");
+    L.push("2. 旁白腳本：分成 "+r[2]+" 段，每段標示【秒數區間】、旁白、建議畫面、字幕重點。");
+    L.push("   - 建議畫面請標明來源：AI 生成／實拍／素材／錄屏／圖表，擇一。");
+    L.push("   - 旁白用口語短句，停頓用「／」，需要強調的詞用 ** 包起來。");
+    L.push("3. 結尾 CTA：追蹤、留言互動、下一支預告，各 1 句。");
+    L.push("4. 標題：3 個，每個 25 字內，不要誇大或誤導。");
+    L.push("5. 縮圖文案：3 個，每個 8 字內。");
+    L.push("6. Hashtag：5 個。");
+    L.push("7. 查證清單：列出腳本裡所有需要查證的事實、數字、日期與人名。");
+    L.push("");
+    L.push("【規則】");
+    L.push("- 全程使用繁體中文與台灣用語。");
+    L.push("- 旁白總字數必須落在 "+r[0]+"～"+r[1]+" 字之間，輸出前請自行數過。");
+    L.push("- 不要編造數據、引述或來源；沒把握的內容一律放進查證清單，並在腳本中改用保守說法。");
+    L.push("- 不要使用任何受版權保護的歌詞、台詞或長段引文。");
+    L.push("- 在腳本中段或結尾留出一個「[我的觀點]」位置，讓我加入自己的看法。");
+    return {text:L.join("\n"), info:"長度 "+len+" 秒，分 "+r[2]+" 段，旁白約 "+r[0]+"～"+r[1]+" 字。"};
+  }
+
+  $("gen").onclick=function(){
+    var b=build(); if(!b) return;
+    save();
+    $("prompt").textContent=b.text; $("info").textContent=b.info;
+    $("out").hidden=false; $("out").scrollIntoView({behavior:"smooth",block:"start"});
+  };
+  $("copy").onclick=function(){
+    var txt=$("prompt").textContent;
+    (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(function(){toast("已複製")},function(){
+      var ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();
+      try{document.execCommand("copy");toast("已複製")}catch(e){toast("複製失敗，請手動選取")}document.body.removeChild(ta)});
+  };
+  $("dl").onclick=function(){
+    var blob=new Blob([$("prompt").textContent],{type:"text/plain;charset=utf-8"});
+    var a=document.createElement("a"); a.href=URL.createObjectURL(blob);
+    a.download="script-prompt.txt"; document.body.appendChild(a); a.click(); document.body.removeChild(a);
+  };
+  restore();
+})();
+</script>
+</body>
+</html>
