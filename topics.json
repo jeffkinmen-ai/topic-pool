@@ -1,10 +1,35 @@
 {
- "updated": "2026-12-11T10:41+08:00",
- "days_of_data": 2,
+ "updated": "2026-12-12T10:46+08:00",
+ "days_of_data": 3,
  "topics": [
   {
+   "topic": "我們的藍調時光 (臺灣電視劇)",
+   "score": 5.44,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 1
+  },
+  {
+   "topic": "黃仁勳",
+   "score": 3.61,
+   "sources": [
+    "news",
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
+   "rank": 2
+  },
+  {
    "topic": "金馬 獎",
-   "score": 3.46,
+   "score": 3.12,
    "sources": [
     "trends",
     "wikipedia"
@@ -13,169 +38,144 @@
    "days_seen": 2,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 1
+   "rank": 3
   },
   {
-   "topic": "我們的藍調時光 (臺灣電視劇)",
-   "score": 3.41,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 2
-  },
-  {
-   "topic": "黃仁勳",
-   "score": 3.22,
+   "topic": "郭泓志",
+   "score": 2.74,
    "sources": [
     "news",
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 3
-  },
-  {
-   "topic": "N221/222次列车",
-   "score": 2.09,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 4
   },
   {
-   "topic": "PlentyOfFish",
-   "score": 2.05,
+   "topic": "梁傑財遇害案",
+   "score": 2.72,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 5
   },
   {
-   "topic": "The Game Awards 2026 入圍名單揭曉！《GTA6》8 項提名領跑，與《007：初露鋒芒》、《惡靈古堡：安魂曲》、《薩爾達傳說：時之笛》等強作角逐年度最佳遊戲",
-   "score": 2.04,
-   "sources": [
-    "news",
-    "trends"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 6
-  },
-  {
-   "topic": "Template:萬曆十年壬午科河南鄉試榜",
-   "score": 1.99,
+   "topic": "六四事件",
+   "score": 2.47,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 6
+  },
+  {
+   "topic": "兰香如故",
+   "score": 2.43,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 7
   },
   {
-   "topic": "任志强批评党媒姓党事件",
-   "score": 1.96,
+   "topic": "麻枝准",
+   "score": 2.38,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 8
   },
   {
-   "topic": "魔星傳奇",
-   "score": 1.94,
+   "topic": "张国清",
+   "score": 2.38,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 9
   },
   {
-   "topic": "卡路士·伊度亞度·費拉利",
-   "score": 1.84,
+   "topic": "信號2",
+   "score": 2.32,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 10
   },
   {
-   "topic": "麻枝准",
-   "score": 1.75,
+   "topic": "百日謊言",
+   "score": 2.25,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 11
   },
   {
-   "topic": "梁傑財遇害案",
-   "score": 1.69,
+   "topic": "习近平",
+   "score": 2.12,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 12
   },
   {
-   "topic": "张国清",
-   "score": 1.65,
+   "topic": "玫瑰戰爭 (無綫電視劇)",
+   "score": 2.03,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 13
   },
   {
-   "topic": "羅傑·威廉斯 (政治人物)",
-   "score": 1.6,
+   "topic": "陈吉宁",
+   "score": 2.02,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 14
   },
   {
-   "topic": "彭帥指控張高麗性醜聞事件",
-   "score": 1.57,
+   "topic": "N221/222次列车",
+   "score": 1.88,
    "sources": [
     "wikipedia"
    ],
@@ -186,8 +186,8 @@
    "rank": 15
   },
   {
-   "topic": "六四事件",
-   "score": 1.54,
+   "topic": "PlentyOfFish",
+   "score": 1.84,
    "sources": [
     "wikipedia"
    ],
@@ -198,58 +198,57 @@
    "rank": 16
   },
   {
-   "topic": "兰香如故",
-   "score": 1.46,
+   "topic": "The Game Awards 2026 入圍名單揭曉！《GTA6》8 項提名領跑，與《007：初露鋒芒》、《惡靈古堡：安魂曲》、《薩爾達傳說：時之笛》等強作角逐年度最佳遊戲",
+   "score": 1.83,
    "sources": [
-    "wikipedia"
+    "news",
+    "trends"
    ],
    "streak_days": 2,
    "days_seen": 2,
    "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
+   "suggested_type": "故事解說 / 懶人包",
    "rank": 17
   },
   {
-   "topic": "信號2",
-   "score": 1.44,
+   "topic": "兩京十五日",
+   "score": 1.8,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 18
   },
   {
-   "topic": "沈伯洋直播政治獻金爭議 徐巧芯：問題在「雙重標準」",
-   "score": 1.43,
+   "topic": "Template:萬曆十年壬午科河南鄉試榜",
+   "score": 1.79,
    "sources": [
-    "news",
     "wikipedia"
    ],
    "streak_days": 2,
    "days_seen": 2,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 19
   },
   {
-   "topic": "林昱珉",
-   "score": 1.42,
+   "topic": "任志强批评党媒姓党事件",
+   "score": 1.77,
    "sources": [
-    "news",
-    "trends"
+    "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 1,
+   "streak_days": 2,
+   "days_seen": 2,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 20
   },
   {
-   "topic": "百日謊言",
-   "score": 1.34,
+   "topic": "魔星傳奇",
+   "score": 1.75,
    "sources": [
     "wikipedia"
    ],
@@ -260,8 +259,8 @@
    "rank": 21
   },
   {
-   "topic": "习近平",
-   "score": 1.27,
+   "topic": "2026年世界羽聯世界巡迴賽總決賽",
+   "score": 1.73,
    "sources": [
     "wikipedia"
    ],
@@ -272,8 +271,8 @@
    "rank": 22
   },
   {
-   "topic": "陈吉宁",
-   "score": 1.25,
+   "topic": "卡路士·伊度亞度·費拉利",
+   "score": 1.66,
    "sources": [
     "wikipedia"
    ],
@@ -284,57 +283,57 @@
    "rank": 23
   },
   {
-   "topic": "郭泓志",
-   "score": 1.2,
+   "topic": "沈伯洋直播政治獻金爭議 徐巧芯：問題在「雙重標準」",
+   "score": 1.64,
    "sources": [
     "news",
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 24
   },
   {
-   "topic": "玫瑰戰爭 (無綫電視劇)",
-   "score": 1.15,
+   "topic": "嫁金钗",
+   "score": 1.61,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 25
   },
   {
-   "topic": "兩京十五日",
-   "score": 1.1,
+   "topic": "空枪",
+   "score": 1.51,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 26
   },
   {
-   "topic": "嫁金钗",
-   "score": 0.98,
+   "topic": "ATEEZ",
+   "score": 1.45,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 27
   },
   {
-   "topic": "紐約華人梁傑財被殺案",
-   "score": 0.96,
+   "topic": "羅傑·威廉斯 (政治人物)",
+   "score": 1.44,
    "sources": [
     "wikipedia"
    ],
@@ -345,8 +344,8 @@
    "rank": 28
   },
   {
-   "topic": "蔡天鳳碎屍案",
-   "score": 0.95,
+   "topic": "彭帥指控張高麗性醜聞事件",
+   "score": 1.41,
    "sources": [
     "wikipedia"
    ],
@@ -357,46 +356,47 @@
    "rank": 29
   },
   {
-   "topic": "2330",
-   "score": 0.95,
+   "topic": "Signal (電視劇)",
+   "score": 1.35,
    "sources": [
-    "trends"
+    "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 1,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 30
   },
   {
-   "topic": "【Yahoo早盤】台股急挫2000點失守3萬7分析師白易弘曝「難翻紅」：鎖定國安基金概念股",
-   "score": 0.95,
+   "topic": "蔡天鳳碎屍案",
+   "score": 1.3,
    "sources": [
-    "news"
+    "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 1,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 31
   },
   {
-   "topic": "哲哲",
-   "score": 0.93,
+   "topic": "杨有林",
+   "score": 1.3,
    "sources": [
-    "trends"
+    "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 1,
+   "streak_days": 2,
+   "days_seen": 2,
    "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 32
   },
   {
-   "topic": "前參謀總長艾森科特任以色列總理尼坦雅胡時代終結| 國際",
-   "score": 0.93,
+   "topic": "林昱珉",
+   "score": 1.28,
    "sources": [
-    "news"
+    "news",
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
@@ -405,80 +405,105 @@
    "rank": 33
   },
   {
-   "topic": "套牢股票",
-   "score": 0.91,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
-   "rank": 34
-  },
-  {
-   "topic": "中國廚師紐約遇害川普下令尋求未成年暴行以成人身分起訴| 國際",
-   "score": 0.91,
-   "sources": [
-    "news"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 35
-  },
-  {
-   "topic": "NewJeans",
-   "score": 0.9,
+   "topic": "2026年WTT总决赛",
+   "score": 1.27,
    "sources": [
     "wikipedia"
    ],
    "streak_days": 2,
    "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 34
+  },
+  {
+   "topic": "張嘉郡 驗 票",
+   "score": 1.23,
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 35
+  },
+  {
+   "topic": "胡海峰",
+   "score": 1.21,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 36
   },
   {
-   "topic": "胡海峰",
-   "score": 0.9,
+   "topic": "金裕貞 (演員)",
+   "score": 1.04,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 37
   },
   {
-   "topic": "阻妃系接棒台南立委 賴總統擬徵召王義川",
-   "score": 0.89,
+   "topic": "詹子萱",
+   "score": 1.04,
    "sources": [
-    "news"
+    "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 1,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 38
   },
   {
-   "topic": "大盤指數",
-   "score": 0.87,
+   "topic": "陳沂 (主持人)",
+   "score": 0.99,
    "sources": [
-    "trends"
+    "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 1,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 39
   },
   {
-   "topic": "5縣市大雨特報！下週東北季風3天一波 冬至、聖誕節「恐有強冷空氣」",
-   "score": 0.87,
+   "topic": "BESTie",
+   "score": 0.99,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 40
+  },
+  {
+   "topic": "1992年洛杉磯暴動",
+   "score": 0.95,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 41
+  },
+  {
+   "topic": "新北中和清晨死亡車禍！女子疑誤闖馬路遭撞飛、連續12車輾壓倒臥身亡",
+   "score": 0.95,
    "sources": [
     "news"
    ],
@@ -486,11 +511,11 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
-   "rank": 40
+   "rank": 42
   },
   {
-   "topic": "楊 理博",
-   "score": 0.85,
+   "topic": "蔡依林演唱會",
+   "score": 0.93,
    "sources": [
     "trends"
    ],
@@ -498,35 +523,11 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "懶人包 / 知識科普",
-   "rank": 41
-  },
-  {
-   "topic": "Signal (電視劇)",
-   "score": 0.85,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 42
-  },
-  {
-   "topic": "ATEEZ",
-   "score": 0.85,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 43
   },
   {
-   "topic": "快訊／高雄里長當選人…遭9惡煞「夜襲往死裡打」搶救中",
-   "score": 0.85,
+   "topic": "花蓮縣長選舉重新計票作業完成張峻陣營將提選舉無效訴訟| 政治",
+   "score": 0.93,
    "sources": [
     "news"
    ],
@@ -537,8 +538,8 @@
    "rank": 44
   },
   {
-   "topic": "勇士 對 金塊",
-   "score": 0.85,
+   "topic": "雙12",
+   "score": 0.91,
    "sources": [
     "trends"
    ],
@@ -549,8 +550,8 @@
    "rank": 45
   },
   {
-   "topic": "核二廠年底爭取再運轉 童子賢：核二、核三年發電價值逾千億",
-   "score": 0.85,
+   "topic": "不滿找錢態度差！惡夫妻3度闖超商　丟茶葉蛋鍋毆店員",
+   "score": 0.91,
    "sources": [
     "news"
    ],
@@ -561,8 +562,8 @@
    "rank": 46
   },
   {
-   "topic": "台灣高鐵",
-   "score": 0.83,
+   "topic": "指數 股票 型 基金",
+   "score": 0.89,
    "sources": [
     "trends"
    ],
@@ -573,20 +574,8 @@
    "rank": 47
   },
   {
-   "topic": "湖人 對 爵士",
-   "score": 0.83,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
-   "rank": 48
-  },
-  {
-   "topic": "幫沈伯洋證清白？徐巧芯認「抖內不算政治獻金」　蕭敬嚴10字酸爆",
-   "score": 0.83,
+   "topic": "週六迎風面仍有大雨！下週天氣變化超快 下探16度",
+   "score": 0.89,
    "sources": [
     "news"
    ],
@@ -594,11 +583,23 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
+   "rank": 48
+  },
+  {
+   "topic": "紐約華人梁傑財被殺案",
+   "score": 0.87,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 2,
+   "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 49
   },
   {
-   "topic": "金像電",
-   "score": 0.82,
+   "topic": "辞职",
+   "score": 0.87,
    "sources": [
     "trends"
    ],
@@ -609,8 +610,8 @@
    "rank": 50
   },
   {
-   "topic": "2縣市大雨特報！雨一路下到週六 專家估：下週「大範圍強冷空氣」南潰",
-   "score": 0.82,
+   "topic": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+   "score": 0.87,
    "sources": [
     "news"
    ],
@@ -621,8 +622,8 @@
    "rank": 51
   },
   {
-   "topic": "中華資安",
-   "score": 0.81,
+   "topic": "2330",
+   "score": 0.85,
    "sources": [
     "trends"
    ],
@@ -633,8 +634,8 @@
    "rank": 52
   },
   {
-   "topic": "花蓮縣長選舉驗票近尾聲 張峻記者會突喊卡",
-   "score": 0.81,
+   "topic": "【Yahoo早盤】台股急挫2000點失守3萬7分析師白易弘曝「難翻紅」：鎖定國安基金概念股",
+   "score": 0.85,
    "sources": [
     "news"
    ],
@@ -645,44 +646,32 @@
    "rank": 53
   },
   {
-   "topic": "賈永婕閨密岳啟儒挺沈伯洋！被問為何倒戈　曝10年前就變「深藍覺醒者」",
-   "score": 0.8,
+   "topic": "國防預算",
+   "score": 0.85,
    "sources": [
-    "news"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 54
   },
   {
-   "topic": "1992年洛杉磯暴動",
-   "score": 0.79,
+   "topic": "王仁曼",
+   "score": 0.85,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 1,
+   "days_seen": 1,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 55
   },
   {
-   "topic": "吳慷仁",
-   "score": 0.79,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
-   "rank": 56
-  },
-  {
-   "topic": "聯合報社論／賴卓創下毀憲亂政惡例，下任閣揆呢？",
-   "score": 0.79,
+   "topic": "廢除非核家園公投過關 核四前廠長問：為什麼核四就不能重啓？",
+   "score": 0.85,
    "sources": [
     "news"
    ],
@@ -690,11 +679,11 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
-   "rank": 57
+   "rank": 56
   },
   {
-   "topic": "台股量縮下跌343點失守39000點的最新股市分析與外資動向",
-   "score": 0.78,
+   "topic": "哲哲",
+   "score": 0.83,
    "sources": [
     "trends"
    ],
@@ -702,11 +691,11 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "懶人包 / 知識科普",
-   "rank": 58
+   "rank": 57
   },
   {
-   "topic": "空枪",
-   "score": 0.78,
+   "topic": "酒鬼女神的酒詭",
+   "score": 0.83,
    "sources": [
     "wikipedia"
    ],
@@ -714,47 +703,47 @@
    "days_seen": 2,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 58
+  },
+  {
+   "topic": "前參謀總長艾森科特任以色列總理尼坦雅胡時代終結| 國際",
+   "score": 0.83,
+   "sources": [
+    "news"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
    "rank": 59
   },
   {
-   "topic": "獨／5億詐團首腦爽交保...一度潛逃落網了！中院將緊急開庭收押機率高",
-   "score": 0.78,
+   "topic": "山邊媽祖",
+   "score": 0.83,
    "sources": [
-    "news"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 60
   },
   {
-   "topic": "南電",
-   "score": 0.77,
+   "topic": "出席名單曝光！賴清德明圓山宴請綠營19選將　沈伯洋出席、兩女將請假",
+   "score": 0.83,
    "sources": [
-    "trends"
+    "news"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
+   "suggested_type": "故事解說 / 懶人包",
    "rank": 61
   },
   {
-   "topic": "半年內7教師離世 朝野立委要求教育部專案調查",
-   "score": 0.77,
-   "sources": [
-    "news"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 62
-  },
-  {
-   "topic": "美時",
-   "score": 0.77,
+   "topic": "套牢股票",
+   "score": 0.82,
    "sources": [
     "trends"
    ],
@@ -762,11 +751,11 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "懶人包 / 知識科普",
-   "rank": 63
+   "rank": 62
   },
   {
-   "topic": "子弟兵稱盧秀燕有意參選2028 凌濤讚3字",
-   "score": 0.77,
+   "topic": "中國廚師紐約遇害川普下令尋求未成年暴行以成人身分起訴| 國際",
+   "score": 0.82,
    "sources": [
     "news"
    ],
@@ -774,11 +763,23 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
+   "rank": 63
+  },
+  {
+   "topic": "NewJeans",
+   "score": 0.81,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 2,
+   "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 64
   },
   {
-   "topic": "手指虎",
-   "score": 0.75,
+   "topic": "celtics vs spurs",
+   "score": 0.81,
    "sources": [
     "trends"
    ],
@@ -789,8 +790,8 @@
    "rank": 65
   },
   {
-   "topic": "政院因應公投結果將修法刪「非核家園」 納淨零排放及核安三原則",
-   "score": 0.75,
+   "topic": "內政部發文「在台灣不說攻頂我們說登頂」　網傻眼：官方當文化警察",
+   "score": 0.81,
    "sources": [
     "news"
    ],
@@ -801,8 +802,8 @@
    "rank": 66
   },
   {
-   "topic": "深海「黑魔鬼」進食祕密揭曉！科學家首度拍到鮟鱇魚生吞畫面",
-   "score": 0.74,
+   "topic": "阻妃系接棒台南立委 賴總統擬徵召王義川",
+   "score": 0.8,
    "sources": [
     "news"
    ],
@@ -813,20 +814,20 @@
    "rank": 67
   },
   {
-   "topic": "不是鄭麗文、黃國昌！2028藍白合有新人選？媒體人點名他「殺出第二條路」：黨籍不是問題| 蔣季容 | 新聞",
-   "score": 0.73,
+   "topic": "僱員",
+   "score": 0.79,
    "sources": [
-    "news"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 68
   },
   {
-   "topic": "下周會習近平 川普喊延長貿易休兵",
-   "score": 0.72,
+   "topic": "選舉補助款去哪了？綠營縣市長們「超暖用途」曝光 數千萬全捐了",
+   "score": 0.79,
    "sources": [
     "news"
    ],
@@ -837,8 +838,8 @@
    "rank": 69
   },
   {
-   "topic": "税",
-   "score": 0.71,
+   "topic": "大盤指數",
+   "score": 0.78,
    "sources": [
     "trends"
    ],
@@ -849,8 +850,8 @@
    "rank": 70
   },
   {
-   "topic": "政大女高材生考上北京清華大學！抖音曬「中國身分證、台灣護照」 中配揭疑點：違法行為",
-   "score": 0.71,
+   "topic": "5縣市大雨特報！下週東北季風3天一波 冬至、聖誕節「恐有強冷空氣」",
+   "score": 0.78,
    "sources": [
     "news"
    ],
@@ -861,8 +862,8 @@
    "rank": 71
   },
   {
-   "topic": "yana jackson",
-   "score": 0.7,
+   "topic": "楊 理博",
+   "score": 0.77,
    "sources": [
     "trends"
    ],
@@ -873,8 +874,8 @@
    "rank": 72
   },
   {
-   "topic": "新北市長選贏、現任議員掉4席 主委黃志雄請辭負政治責任",
-   "score": 0.7,
+   "topic": "快訊／高雄里長當選人…遭9惡煞「夜襲往死裡打」搶救中",
+   "score": 0.77,
    "sources": [
     "news"
    ],
@@ -885,20 +886,20 @@
    "rank": 73
   },
   {
-   "topic": "伊朗突下令「全國大停擺」！政府機關關閉、學校改線上",
-   "score": 0.7,
+   "topic": "勇士 對 金塊",
+   "score": 0.77,
    "sources": [
-    "news"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 74
   },
   {
-   "topic": "防川普投顧炒股？ 美眾院通過「禁止總統買股票」",
-   "score": 0.68,
+   "topic": "核二廠年底爭取再運轉 童子賢：核二、核三年發電價值逾千億",
+   "score": 0.77,
    "sources": [
     "news"
    ],
@@ -909,20 +910,20 @@
    "rank": 75
   },
   {
-   "topic": "張忠謀點出台灣缺電　童子賢：真正缺的是3種電",
-   "score": 0.68,
+   "topic": "馬刺",
+   "score": 0.77,
    "sources": [
-    "news"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 76
   },
   {
-   "topic": "紐約華裔女全裸陳屍按摩店！遭性侵狂刺77刀 2根手指幾乎砍斷",
-   "score": 0.66,
+   "topic": "厲害！台灣火舞達人楊立微 明登義大利達人秀總決賽舞台",
+   "score": 0.77,
    "sources": [
     "news"
    ],
@@ -933,20 +934,20 @@
    "rank": 77
   },
   {
-   "topic": "輝達點名有台廠涉及違規 10-Q 季報增列近7,000字風險因素",
-   "score": 0.66,
+   "topic": "朴珍榮",
+   "score": 0.76,
    "sources": [
-    "news"
+    "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 1,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 78
   },
   {
-   "topic": "川普稱遭毆死華裔廚師在台灣有親屬 林佳龍證實已提供協助",
-   "score": 0.65,
+   "topic": "俄羅斯轟烏克蘭公車釀20亡 基輔驚傳汽車炸彈狙殺3軍官",
+   "score": 0.76,
    "sources": [
     "news"
    ],
@@ -957,32 +958,32 @@
    "rank": 79
   },
   {
-   "topic": "金裕貞 (演員)",
-   "score": 0.64,
+   "topic": "台灣高鐵",
+   "score": 0.75,
    "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 80
-  },
-  {
-   "topic": "2026年世界羽聯世界巡迴賽總決賽",
-   "score": 0.64,
-   "sources": [
-    "wikipedia"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 80
+  },
+  {
+   "topic": "湖人 對 爵士",
+   "score": 0.75,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 81
   },
   {
-   "topic": "東京JR馬喰町命案 陸男大生嫌犯母親赴日被追訪！哽咽稱「心很痛」",
-   "score": 0.63,
+   "topic": "幫沈伯洋證清白？徐巧芯認「抖內不算政治獻金」　蕭敬嚴10字酸爆",
+   "score": 0.75,
    "sources": [
     "news"
    ],
@@ -993,8 +994,8 @@
    "rank": 82
   },
   {
-   "topic": "〈美股早盤〉Fed剛升息市場又承壓！CPI難讓投資人安心 主要指數漲跌互現",
-   "score": 0.62,
+   "topic": "俄核武研究中心爆炸釀6死！美軍罕見出動核輻射偵測機 兩度飛近俄北部",
+   "score": 0.74,
    "sources": [
     "news"
    ],
@@ -1005,20 +1006,20 @@
    "rank": 83
   },
   {
-   "topic": "賺了台積電股息賠了價差！魏哲家一家3個月蒸發18億元 大股東縮水3638億元",
-   "score": 0.6,
+   "topic": "金像電",
+   "score": 0.73,
    "sources": [
-    "news"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 84
   },
   {
-   "topic": "《Final Fantasy VII Revelation》公開新預告 收錄「降臨神子」內容",
-   "score": 0.6,
+   "topic": "2縣市大雨特報！雨一路下到週六 專家估：下週「大範圍強冷空氣」南潰",
+   "score": 0.73,
    "sources": [
     "news"
    ],
@@ -1029,20 +1030,20 @@
    "rank": 85
   },
   {
-   "topic": "杨有林",
-   "score": 0.59,
+   "topic": "中華資安",
+   "score": 0.73,
    "sources": [
-    "wikipedia"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 86
   },
   {
-   "topic": "《深淵傳奇》完全重製版《重響》正式發表重溫尋找誕生意義的冒險故事- 股市爆料同學會",
-   "score": 0.59,
+   "topic": "花蓮縣長選舉驗票近尾聲 張峻記者會突喊卡",
+   "score": 0.73,
    "sources": [
     "news"
    ],
@@ -1053,8 +1054,8 @@
    "rank": 87
   },
   {
-   "topic": "張忠謀上 Podcast 不認為台積電是台灣矽盾 強調不會介入地緣政治問題",
-   "score": 0.58,
+   "topic": "賈永婕閨密岳啟儒挺沈伯洋！被問為何倒戈　曝10年前就變「深藍覺醒者」",
+   "score": 0.72,
    "sources": [
     "news"
    ],
@@ -1065,20 +1066,20 @@
    "rank": 88
   },
   {
-   "topic": "《生化奇兵》第4代終於公開！初代2028年從頭重製搶先上市！",
-   "score": 0.57,
+   "topic": "巴鈺",
+   "score": 0.72,
    "sources": [
-    "news"
+    "wikipedia"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 89
   },
   {
-   "topic": "Fed升息一碼！台指期夜盤漲逾千點　美股費半收高近300點",
-   "score": 0.56,
+   "topic": "華郵：以色列新政府根基不穩 內唐亞胡恐很快捲土重來",
+   "score": 0.72,
    "sources": [
     "news"
    ],
@@ -1089,32 +1090,20 @@
    "rank": 90
   },
   {
-   "topic": "《死亡復甦》相隔 10 年新作亮相！初代主角法蘭克再度回歸",
-   "score": 0.55,
+   "topic": "吳慷仁",
+   "score": 0.71,
    "sources": [
-    "news"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 91
   },
   {
-   "topic": "陳沂 (主持人)",
-   "score": 0.54,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 92
-  },
-  {
-   "topic": "《潛水員戴夫》哥吉拉DLC限時免費至12月底 家機版玩家須手動領取",
-   "score": 0.54,
+   "topic": "聯合報社論／賴卓創下毀憲亂政惡例，下任閣揆呢？",
+   "score": 0.71,
    "sources": [
     "news"
    ],
@@ -1122,11 +1111,23 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
+   "rank": 92
+  },
+  {
+   "topic": "台股量縮下跌343點失守39000點的最新股市分析與外資動向",
+   "score": 0.7,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 93
   },
   {
-   "topic": "知名成人網站公開 2026 年度搜尋排行！《GTA6》露西亞成功上榜、里昂成唯一登榜男角",
-   "score": 0.53,
+   "topic": "獨／5億詐團首腦爽交保...一度潛逃落網了！中院將緊急開庭收押機率高",
+   "score": 0.7,
    "sources": [
     "news"
    ],
@@ -1137,20 +1138,20 @@
    "rank": 94
   },
   {
-   "topic": "周子瑜AAA幕後照曝！身旁「黑框眼鏡妹」意外爆紅狂吸11萬讚 網笑：子瑜瞬間變反派",
-   "score": 0.53,
+   "topic": "美時",
+   "score": 0.7,
    "sources": [
-    "news"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 95
   },
   {
-   "topic": "2歲兒子突假裝不認識劉冠廷無奈發聲：工作才能買果泥給你| 星聞",
-   "score": 0.51,
+   "topic": "子弟兵稱盧秀燕有意參選2028 凌濤讚3字",
+   "score": 0.7,
    "sources": [
     "news"
    ],
@@ -1161,8 +1162,8 @@
    "rank": 96
   },
   {
-   "topic": "以964為基礎、車身訂製手繪茉莉花，Singer發表911「Jasmine in Bloom」 - U-CAR新聞",
-   "score": 0.49,
+   "topic": "日本爆紅獼猴寶寶Panchi病逝抱著紅毛猩猩玩偶成絕響| 國際",
+   "score": 0.7,
    "sources": [
     "news"
    ],
@@ -1173,20 +1174,20 @@
    "rank": 97
   },
   {
-   "topic": "李博翔",
-   "score": 0.49,
+   "topic": "南電",
+   "score": 0.69,
    "sources": [
-    "wikipedia"
+    "trends"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 98
   },
   {
-   "topic": "始源快閃寵粉！UNIQLO「台南柳丁」穿搭意外爆紅 釣出小編韓文親告白",
-   "score": 0.49,
+   "topic": "半年內7教師離世 朝野立委要求教育部專案調查",
+   "score": 0.69,
    "sources": [
     "news"
    ],
@@ -1197,15 +1198,15 @@
    "rank": 99
   },
   {
-   "topic": "《雲初令》首播虞書欣遭夫家逼瘋活埋重生復仇超狗血 憑3關鍵打趴《古樂風華錄》收視奪冠",
-   "score": 0.47,
+   "topic": "逐玉",
+   "score": 0.68,
    "sources": [
-    "news"
+    "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 1,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 100
   }
  ]
