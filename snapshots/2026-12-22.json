@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "source": "trends",
+   "rank": 1,
+   "title": "瑞昱股價"
+  },
+  {
+   "source": "trends",
+   "rank": 2,
+   "title": "pqc"
+  },
+  {
+   "source": "trends",
+   "rank": 3,
+   "title": "2049"
+  },
+  {
+   "source": "trends",
+   "rank": 4,
+   "title": "華星光"
+  },
+  {
+   "source": "trends",
+   "rank": 5,
+   "title": "6285"
+  },
+  {
+   "source": "trends",
+   "rank": 6,
+   "title": "鵜鶘 對 灰熊"
+  },
+  {
+   "source": "trends",
+   "rank": 7,
+   "title": "中華資安"
+  },
+  {
+   "source": "trends",
+   "rank": 8,
+   "title": "4919"
+  },
+  {
+   "source": "trends",
+   "rank": 9,
+   "title": "3704"
+  },
+  {
+   "source": "trends",
+   "rank": 10,
+   "title": "達發"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 1,
+   "title": "復仇者聯盟：末日崛起"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 2,
+   "title": "夢響年代"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 3,
+   "title": "我們的藍調時光 (臺灣電視劇)"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 4,
+   "title": "台南雙警遇襲命案"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 5,
+   "title": "功夫 (2026年電影)"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 6,
+   "title": "BESTie"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 7,
+   "title": "復仇者聯盟：秘密戰爭"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 8,
+   "title": "兰香如故"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 9,
+   "title": "郭珮文"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 10,
+   "title": "女神配對計劃2"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 11,
+   "title": "第十四世达赖喇嘛"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 12,
+   "title": "沙丘：第三部"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 13,
+   "title": "新聊斋"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 14,
+   "title": "吳克群"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 15,
+   "title": "百日謊言"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 16,
+   "title": "六四事件"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 17,
+   "title": "周榆修"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 18,
+   "title": "沙丘 (2021年電影)"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 19,
+   "title": "习近平"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 20,
+   "title": "末日博士"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 21,
+   "title": "姜棟元"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 22,
+   "title": "嫁金钗"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 23,
+   "title": "天賦 (韓國電視劇)"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 24,
+   "title": "藥師少女的獨語"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 25,
+   "title": "凡妮莎·寇比"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 26,
+   "title": "楊智伃"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 27,
+   "title": "我們的藍調時光"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 28,
+   "title": "佘詩曼"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 29,
+   "title": "好搭档"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 30,
+   "title": "太阳星辰 (电视剧)"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 31,
+   "title": "布蘭妮·墨菲"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 32,
+   "title": "朱麗蒨"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 33,
+   "title": "全球变暖"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 34,
+   "title": "信號2"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 35,
+   "title": "蔡楓華"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 36,
+   "title": "荣梓杉"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 37,
+   "title": "吳達偉 (臺灣)"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 38,
+   "title": "何猷君"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 39,
+   "title": "劉德華"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 40,
+   "title": "警是個大佬"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 41,
+   "title": "車侑城"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 42,
+   "title": "A2O MAY"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 43,
+   "title": "Z-Library"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 44,
+   "title": "空枪"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 45,
+   "title": "劉思慕 (演員)"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 46,
+   "title": "悠長假期"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 47,
+   "title": "兩京十五日"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 48,
+   "title": "趙羅尼"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 49,
+   "title": "曹星如"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 50,
+   "title": "何沛珈"
+  },
+  {
+   "source": "news",
+   "rank": 1,
+   "title": "黃仁勳一致歉、台積電跌35元終結連4漲！分析師：守穩2117元能反攻"
+  },
+  {
+   "source": "news",
+   "rank": 2,
+   "title": "林信吾殺2警逃死！台南高檢提三審上訴　總統府：司法應回應社會期待"
+  },
+  {
+   "source": "news",
+   "rank": 3,
+   "title": "川普宣佈對無煙煤加徵100％進口關稅 台灣等夥伴享15％上限"
+  },
+  {
+   "source": "news",
+   "rank": 4,
+   "title": "今起回暖 吳德榮：周五首波強烈大陸冷氣團報到 周末恐再創入冬低溫"
+  },
+  {
+   "source": "news",
+   "rank": 5,
+   "title": "普發1萬大幅推進「有望1月入帳」　她再承諾2027加碼2萬"
+  },
+  {
+   "source": "news",
+   "rank": 6,
+   "title": "美眾院331比0通過AI晶片管制法案 送交川普簽署"
+  },
+  {
+   "source": "news",
+   "rank": 7,
+   "title": "奧美廣告總監獵巫台電測量員大翻車！公司粉專被灌爆 集團2點聲明急滅火 | 張庭維 | 新聞"
+  },
+  {
+   "source": "news",
+   "rank": 8,
+   "title": "基隆生變…國民黨2資深議員退黨 衝擊議長選舉"
+  },
+  {
+   "source": "news",
+   "rank": 9,
+   "title": "張善政小內閣洗牌！饒慶鈴傳卸任後將接桃園副市長 本人回應了"
+  },
+  {
+   "source": "news",
+   "rank": 10,
+   "title": "批蔣萬安「選完還在造勢」 葉耀元：說沒要選2028不知道多少人會信"
+  },
+  {
+   "source": "news",
+   "rank": 11,
+   "title": "納坦雅胡連文件夾都沒留！以色列新政府傻眼"
+  },
+  {
+   "source": "news",
+   "rank": 12,
+   "title": "海綿用到發黑！養生婦竟急性腎損傷 醫揭家中「2物」恐藏致病菌"
+  },
+  {
+   "source": "news",
+   "rank": 13,
+   "title": "烏軍連夜猛轟克里米亞大橋！　鐵路遭擊中「逾20次」全面癱瘓"
+  },
+  {
+   "source": "news",
+   "rank": 14,
+   "title": "川普碰壁！美國國防授權法案闖關失敗 恐65年來首度難產"
+  },
+  {
+   "source": "news",
+   "rank": 15,
+   "title": "台股反彈行情還沒完！法人揭三大利多 估年底重返41K、明年元月衝44K"
+  },
+  {
+   "source": "news",
+   "rank": 16,
+   "title": "房貸大鬆綁1／早點放寬能救5千家庭？專家點名「3種人」成最慘冤大頭"
+  },
+  {
+   "source": "news",
+   "rank": 17,
+   "title": "〈美股盤後〉美眾院通過晶片管制法案！費半逆勢收黑 那指重返25000點"
+  },
+  {
+   "source": "news",
+   "rank": 18,
+   "title": "0050投資人數突破417萬人再創高 主動式ETF逾7成掉粉"
+  },
+  {
+   "source": "news",
+   "rank": 19,
+   "title": "索尼突襲祭出 PS5 年終大促銷 數千款遊戲最低下殺一折"
+  },
+  {
+   "source": "news",
+   "rank": 20,
+   "title": "PlayStation.Blog 2026年度遊戲獎公布！19部門票選結果出爐，日本Fami通電擊遊戲獎同步開放投票！"
+  },
+  {
+   "source": "news",
+   "rank": 21,
+   "title": "西柏推出旗艦機種8x9無縫切換影音矩陣"
+  },
+  {
+   "source": "news",
+   "rank": 22,
+   "title": "《Revenger BEFORE ORIGIN》1 月 26 日上市 手機 RPG 以 UE5 重製 試玩版開放"
+  },
+  {
+   "source": "news",
+   "rank": 23,
+   "title": "Ailee宣布離婚！與《單身即地獄》崔時訓近2年婚姻告終 公司發聲證實了"
+  },
+  {
+   "source": "news",
+   "rank": 24,
+   "title": "李㼈19歲帥兒曝光 網見同框照讚「神似謝霆鋒」"
+  },
+  {
+   "source": "news",
+   "rank": 25,
+   "title": "歐陽娣娣帶貨超慘「一晚只賣100支口紅」！　選秀成團不到2年解散"
+  },
+  {
+   "source": "news",
+   "rank": 26,
+   "title": "（直擊）等1hr值得了 永野芽郁抵台「寵粉8分鐘」比心揮手零死角"
+  },
+  {
+   "source": "news",
+   "rank": 27,
+   "title": "中職洋帥30年首見 台日教頭平分半壁江山"
+  },
+  {
+   "source": "news",
+   "rank": 28,
+   "title": "徐博瑋遭兄弟戰力外迎新東家！與台鋼達共識　戰力外名單約簽3人"
+  },
+  {
+   "source": "news",
+   "rank": 29,
+   "title": "圖解》2027年恐沒大聯盟可看！封館前才狂砸千億搶人，老闆推薪資上限遭罵「核彈」：上次這樣世界大賽直接取消"
+  },
+  {
+   "source": "news",
+   "rank": 30,
+   "title": "前賽揚強投手套驚見「神秘黏膠」！禁賽1場+罰款 再犯恐永久逐出聯盟"
+  },
+  {
+   "source": "news",
+   "rank": 31,
+   "title": "印度職場女性糖尿病風險攀升 18至30歲逾兩成亮紅燈 - 商傳媒"
+  },
+  {
+   "source": "news",
+   "rank": 32,
+   "title": "長照扛出病／半癱父噎成植物人又遇母失智 女星重度憂鬱一度想不開"
+  },
+  {
+   "source": "news",
+   "rank": 33,
+   "title": "停經後女性多運動，深層睡眠可能增加！214人研究揭開運動與睡眠關聯！"
+  },
+  {
+   "source": "news",
+   "rank": 34,
+   "title": "健檢沒紅字卻總覺得累？凶手竟藏在床墊下！逾兩千六百筆檢測數據揭「黴菌毒素」隱形危機"
+  }
+ ]
+}
