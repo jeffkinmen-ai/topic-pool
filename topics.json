@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T09:47+08:00",
+ "updated": "2026-12-27T09:47+08:00",
  "days_of_data": 15,
  "topics": [
   {
    "topic": "我們的藍調時光 (臺灣電視劇)",
-   "score": 18.6,
+   "score": 17.51,
    "sources": [
     "wikipedia"
    ],
@@ -15,8 +15,20 @@
    "rank": 1
   },
   {
+   "topic": "夢響年代",
+   "score": 12.63,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 15,
+   "days_seen": 15,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 2
+  },
+  {
    "topic": "復仇者聯盟：末日崛起",
-   "score": 11.86,
+   "score": 12.12,
    "sources": [
     "wikipedia"
    ],
@@ -24,23 +36,11 @@
    "days_seen": 15,
    "trend": "持平",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 2
-  },
-  {
-   "topic": "夢響年代",
-   "score": 11.82,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 14,
-   "days_seen": 14,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 3
   },
   {
    "topic": "兰香如故",
-   "score": 11.8,
+   "score": 11.87,
    "sources": [
     "wikipedia"
    ],
@@ -52,19 +52,19 @@
   },
   {
    "topic": "悠長假期 (香港電視劇)",
-   "score": 10.78,
+   "score": 10.92,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 10,
-   "days_seen": 10,
+   "streak_days": 11,
+   "days_seen": 11,
    "trend": "持平",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 5
   },
   {
    "topic": "六四事件",
-   "score": 10.5,
+   "score": 10.46,
    "sources": [
     "wikipedia"
    ],
@@ -76,7 +76,7 @@
   },
   {
    "topic": "习近平",
-   "score": 10.22,
+   "score": 10.0,
    "sources": [
     "wikipedia"
    ],
@@ -87,8 +87,20 @@
    "rank": 7
   },
   {
+   "topic": "警是個大佬",
+   "score": 8.37,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 12,
+   "days_seen": 12,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 8
+  },
+  {
    "topic": "百日謊言",
-   "score": 8.73,
+   "score": 8.18,
    "sources": [
     "wikipedia"
    ],
@@ -96,59 +108,83 @@
    "days_seen": 15,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 8
-  },
-  {
-   "topic": "信號2",
-   "score": 7.53,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 15,
-   "days_seen": 15,
-   "trend": "持平",
-   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 9
   },
   {
    "topic": "BESTie",
-   "score": 7.49,
+   "score": 7.59,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 11,
+   "streak_days": 12,
    "days_seen": 14,
    "trend": "持平",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 10
   },
   {
-   "topic": "警是個大佬",
-   "score": 7.49,
+   "topic": "台南雙警遇襲命案",
+   "score": 7.47,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 11,
-   "days_seen": 11,
+   "streak_days": 8,
+   "days_seen": 8,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 11
   },
   {
-   "topic": "台南雙警遇襲命案",
-   "score": 6.84,
+   "topic": "信號2",
+   "score": 7.27,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 7,
-   "days_seen": 7,
-   "trend": "上升",
+   "streak_days": 15,
+   "days_seen": 15,
+   "trend": "持平",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 12
   },
   {
+   "topic": "新聊斋",
+   "score": 6.81,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 10,
+   "days_seen": 10,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 13
+  },
+  {
    "topic": "復仇者聯盟：秘密戰爭",
-   "score": 6.64,
+   "score": 6.63,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 10,
+   "days_seen": 10,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 14
+  },
+  {
+   "topic": "沙丘：第三部",
+   "score": 6.06,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 11,
+   "days_seen": 11,
+   "trend": "持平",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 15
+  },
+  {
+   "topic": "功夫 (2026年電影)",
+   "score": 5.86,
    "sources": [
     "wikipedia"
    ],
@@ -156,11 +192,11 @@
    "days_seen": 9,
    "trend": "持平",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 13
+   "rank": 16
   },
   {
    "topic": "嫁金钗",
-   "score": 6.11,
+   "score": 5.78,
    "sources": [
     "wikipedia"
    ],
@@ -168,72 +204,36 @@
    "days_seen": 15,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 14
-  },
-  {
-   "topic": "新聊斋",
-   "score": 6.03,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 9,
-   "days_seen": 9,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 15
-  },
-  {
-   "topic": "沙丘：第三部",
-   "score": 5.81,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 10,
-   "days_seen": 10,
-   "trend": "持平",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 16
-  },
-  {
-   "topic": "功夫 (2026年電影)",
-   "score": 5.48,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 8,
-   "days_seen": 8,
-   "trend": "持平",
-   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 17
   },
   {
    "topic": "黃仁勳",
-   "score": 4.99,
+   "score": 4.36,
    "sources": [
     "news",
     "wikipedia"
    ],
    "streak_days": 4,
-   "days_seen": 9,
+   "days_seen": 8,
    "trend": "下降",
    "suggested_type": "故事解說 / 懶人包",
    "rank": 18
   },
   {
-   "topic": "梁傑財遇害案",
-   "score": 4.5,
+   "topic": "沙丘 (2021年電影)",
+   "score": 3.99,
    "sources": [
     "wikipedia"
    ],
    "streak_days": 10,
    "days_seen": 10,
-   "trend": "下降",
+   "trend": "持平",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 19
   },
   {
    "topic": "末日博士",
-   "score": 4.4,
+   "score": 3.96,
    "sources": [
     "wikipedia"
    ],
@@ -245,58 +245,95 @@
   },
   {
    "topic": "中華民國",
-   "score": 3.7,
+   "score": 3.76,
    "sources": [
     "news",
     "wikipedia"
    ],
-   "streak_days": 3,
+   "streak_days": 4,
    "days_seen": 12,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 21
   },
   {
-   "topic": "沙丘 (2021年電影)",
-   "score": 3.68,
+   "topic": "太平山",
+   "score": 3.65,
+   "sources": [
+    "news",
+    "trends"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
+   "rank": 22
+  },
+  {
+   "topic": "梁傑財遇害案",
+   "score": 3.62,
    "sources": [
     "wikipedia"
    ],
    "streak_days": 9,
    "days_seen": 9,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 22
-  },
-  {
-   "topic": "吳克群",
-   "score": 3.46,
-   "sources": [
-    "news",
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 8,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 23
   },
   {
-   "topic": "沈伯洋",
-   "score": 3.34,
+   "topic": "吳克群",
+   "score": 3.12,
    "sources": [
     "news",
     "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 6,
+   "streak_days": 2,
+   "days_seen": 8,
    "trend": "下降",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 24
   },
   {
+   "topic": "圣诞节",
+   "score": 3.02,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 25
+  },
+  {
+   "topic": "賴清德將組戰鬥內閣 陳其邁閣揆熱門人選",
+   "score": 2.97,
+   "sources": [
+    "news",
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 26
+  },
+  {
+   "topic": "克林·伊斯威特",
+   "score": 2.93,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 27
+  },
+  {
    "topic": "娜然",
-   "score": 3.14,
+   "score": 2.83,
    "sources": [
     "wikipedia"
    ],
@@ -304,11 +341,11 @@
    "days_seen": 7,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 25
+   "rank": 28
   },
   {
    "topic": "第十四世达赖喇嘛",
-   "score": 3.14,
+   "score": 2.83,
    "sources": [
     "wikipedia"
    ],
@@ -316,11 +353,11 @@
    "days_seen": 5,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 26
+   "rank": 29
   },
   {
    "topic": "凡妮莎·寇比",
-   "score": 3.03,
+   "score": 2.73,
    "sources": [
     "wikipedia"
    ],
@@ -328,281 +365,269 @@
    "days_seen": 9,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 27
+   "rank": 30
   },
   {
-   "topic": "章家瑄製片夫猝逝！ 昔交往沈世朋 竹聯幫大佬父放話：劈腿斷手腳",
-   "score": 2.9,
+   "topic": "張麗善",
+   "score": 2.73,
    "sources": [
     "news",
     "wikipedia"
    ],
    "streak_days": 3,
-   "days_seen": 3,
+   "days_seen": 4,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 28
+   "rank": 31
   },
   {
-   "topic": "荣梓杉",
-   "score": 2.84,
+   "topic": "車侑城",
+   "score": 2.63,
+   "sources": [
+    "news",
+    "wikipedia"
+   ],
+   "streak_days": 2,
+   "days_seen": 5,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 32
+  },
+  {
+   "topic": "劉思慕 (演員)",
+   "score": 2.61,
    "sources": [
     "wikipedia"
    ],
    "streak_days": 6,
    "days_seen": 6,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 29
-  },
-  {
-   "topic": "TWS (團體)",
-   "score": 2.73,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 8,
-   "days_seen": 8,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 30
-  },
-  {
-   "topic": "中華資安",
-   "score": 2.58,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 3,
-   "days_seen": 4,
    "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
-   "rank": 31
-  },
-  {
-   "topic": "太平山",
-   "score": 2.53,
-   "sources": [
-    "news",
-    "trends"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 32
-  },
-  {
-   "topic": "6285",
-   "score": 2.52,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 3,
-   "days_seen": 4,
-   "trend": "下降",
-   "suggested_type": "懶人包 / 知識科普",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 33
   },
   {
-   "topic": "DRAM價格超車HBM！南亞科、華邦電2027產能賣光 2028恐反轉？",
-   "score": 2.48,
-   "sources": [
-    "news",
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 3,
-   "trend": "下降",
-   "suggested_type": "懶人包 / 知識科普",
-   "rank": 34
-  },
-  {
-   "topic": "周榆修",
-   "score": 2.45,
+   "topic": "章家瑄製片夫猝逝！ 昔交往沈世朋 竹聯幫大佬父放話：劈腿斷手腳",
+   "score": 2.61,
    "sources": [
     "news",
     "wikipedia"
    ],
    "streak_days": 3,
    "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 34
+  },
+  {
+   "topic": "荣梓杉",
+   "score": 2.56,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 6,
+   "days_seen": 6,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 35
   },
   {
-   "topic": "劉思慕 (演員)",
-   "score": 2.34,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 5,
-   "days_seen": 5,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 36
-  },
-  {
-   "topic": "克林·伊斯威特",
-   "score": 2.33,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 37
-  },
-  {
-   "topic": "兩京十五日",
-   "score": 2.2,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 11,
-   "days_seen": 11,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 38
-  },
-  {
-   "topic": "羅皓誼",
-   "score": 2.19,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 3,
-   "days_seen": 3,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 39
-  },
-  {
-   "topic": "賴清德將組戰鬥內閣 陳其邁閣揆熱門人選",
-   "score": 2.15,
-   "sources": [
-    "news",
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 40
-  },
-  {
-   "topic": "二十國集團",
-   "score": 2.11,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 4,
-   "days_seen": 4,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 41
-  },
-  {
-   "topic": "霍啟山",
-   "score": 2.03,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 6,
-   "days_seen": 6,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 42
-  },
-  {
-   "topic": "郭珮文",
-   "score": 2.0,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 3,
-   "days_seen": 3,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 43
-  },
-  {
-   "topic": "圣诞节",
-   "score": 1.99,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 44
-  },
-  {
-   "topic": "向民眾黨6席拋橄欖枝！議長選舉爭在野支持　林亮君：保有合作最大彈性",
-   "score": 1.98,
-   "sources": [
-    "news",
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 3,
-   "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
-   "rank": 45
-  },
-  {
-   "topic": "逐玉",
-   "score": 1.91,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 4,
-   "days_seen": 8,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 46
-  },
-  {
-   "topic": "朱玲玲",
-   "score": 1.89,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 6,
-   "days_seen": 6,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 47
-  },
-  {
-   "topic": "冬至",
-   "score": 1.87,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 3,
-   "days_seen": 3,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 48
-  },
-  {
-   "topic": "Z-Library",
-   "score": 1.81,
+   "topic": "TWS (團體)",
+   "score": 2.46,
    "sources": [
     "wikipedia"
    ],
    "streak_days": 8,
    "days_seen": 8,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 36
+  },
+  {
+   "topic": "中華資安",
+   "score": 2.32,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 3,
+   "days_seen": 4,
+   "trend": "下降",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 37
+  },
+  {
+   "topic": "6285",
+   "score": 2.27,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 3,
+   "days_seen": 4,
+   "trend": "下降",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 38
+  },
+  {
+   "topic": "DRAM價格超車HBM！南亞科、華邦電2027產能賣光 2028恐反轉？",
+   "score": 2.24,
+   "sources": [
+    "news",
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 3,
+   "trend": "下降",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 39
+  },
+  {
+   "topic": "周榆修",
+   "score": 2.21,
+   "sources": [
+    "news",
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 40
+  },
+  {
+   "topic": "羅皓誼",
+   "score": 1.97,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 41
+  },
+  {
+   "topic": "长津湖战役",
+   "score": 1.93,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 2,
+   "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 42
+  },
+  {
+   "topic": "二十國集團",
+   "score": 1.9,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 4,
+   "days_seen": 4,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 43
+  },
+  {
+   "topic": "霍啟山",
+   "score": 1.83,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 6,
+   "days_seen": 6,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 44
+  },
+  {
+   "topic": "郭珮文",
+   "score": 1.8,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 45
+  },
+  {
+   "topic": "向民眾黨6席拋橄欖枝！議長選舉爭在野支持　林亮君：保有合作最大彈性",
+   "score": 1.78,
+   "sources": [
+    "news",
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 3,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 46
+  },
+  {
+   "topic": "兩京十五日",
+   "score": 1.71,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 10,
+   "days_seen": 10,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 47
+  },
+  {
+   "topic": "朱玲玲",
+   "score": 1.7,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 6,
+   "days_seen": 6,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 48
+  },
+  {
+   "topic": "冬至",
+   "score": 1.68,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 49
   },
   {
+   "topic": "劉北元",
+   "score": 1.68,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 2,
+   "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 50
+  },
+  {
+   "topic": "Z-Library",
+   "score": 1.63,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 8,
+   "days_seen": 8,
+   "trend": "持平",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 51
+  },
+  {
    "topic": "藥師少女的獨語",
-   "score": 1.8,
+   "score": 1.62,
    "sources": [
     "wikipedia"
    ],
@@ -610,11 +635,35 @@
    "days_seen": 8,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 50
+   "rank": 52
+  },
+  {
+   "topic": "逐玉",
+   "score": 1.61,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 4,
+   "days_seen": 7,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 53
+  },
+  {
+   "topic": "每股盈餘",
+   "score": 1.59,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 54
   },
   {
    "topic": "不是黃國昌！民眾黨大將任新北副市長 李四川小內閣名單曝光：楊智伃也入閣 | 李瑋萱 | 新聞",
-   "score": 1.72,
+   "score": 1.55,
    "sources": [
     "news",
     "wikipedia"
@@ -623,23 +672,35 @@
    "days_seen": 3,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 51
+   "rank": 55
+  },
+  {
+   "topic": "紫色大丽花",
+   "score": 1.54,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 2,
+   "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 56
   },
   {
    "topic": "佘詩曼",
-   "score": 1.7,
+   "score": 1.53,
    "sources": [
     "wikipedia"
    ],
    "streak_days": 3,
    "days_seen": 3,
-   "trend": "上升",
+   "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 52
+   "rank": 57
   },
   {
    "topic": "中信金",
-   "score": 1.64,
+   "score": 1.47,
    "sources": [
     "news",
     "trends"
@@ -648,84 +709,59 @@
    "days_seen": 3,
    "trend": "下降",
    "suggested_type": "懶人包 / 知識科普",
-   "rank": 53
-  },
-  {
-   "topic": "霍英東",
-   "score": 1.61,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 6,
-   "days_seen": 6,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 54
-  },
-  {
-   "topic": "易炼红",
-   "score": 1.54,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 3,
-   "days_seen": 3,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 55
-  },
-  {
-   "topic": "霍震霆",
-   "score": 1.52,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 6,
-   "days_seen": 6,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 56
-  },
-  {
-   "topic": "空枪",
-   "score": 1.46,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 9,
-   "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 57
-  },
-  {
-   "topic": "車侑城",
-   "score": 1.36,
-   "sources": [
-    "news",
-    "wikipedia"
-   ],
-   "streak_days": 1,
-   "days_seen": 4,
-   "trend": "持平",
-   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 58
   },
   {
-   "topic": "2026年世界羽聯世界巡迴賽總決賽",
-   "score": 1.35,
+   "topic": "霍英東",
+   "score": 1.45,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 4,
-   "days_seen": 4,
+   "streak_days": 6,
+   "days_seen": 6,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 59
   },
   {
+   "topic": "易炼红",
+   "score": 1.39,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "持平",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 60
+  },
+  {
+   "topic": "AI 霸總短劇席捲全球：為何疲憊的現代人，渴望一場「絕對偏愛」？",
+   "score": 1.39,
+   "sources": [
+    "news"
+   ],
+   "streak_days": 1,
+   "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
+   "rank": 61
+  },
+  {
+   "topic": "霍震霆",
+   "score": 1.37,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 6,
+   "days_seen": 6,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 62
+  },
+  {
    "topic": "就職恐生變！涉詐助理費2千萬7連霸台北市議員汪志冰聲押禁見| 法律前線| 社會",
-   "score": 1.32,
+   "score": 1.19,
    "sources": [
     "news",
     "wikipedia"
@@ -734,11 +770,11 @@
    "days_seen": 3,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 60
+   "rank": 63
   },
   {
    "topic": "天賦 (韓國電視劇)",
-   "score": 1.3,
+   "score": 1.17,
    "sources": [
     "wikipedia"
    ],
@@ -746,83 +782,47 @@
    "days_seen": 5,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 61
+   "rank": 64
   },
   {
    "topic": "3704",
-   "score": 1.3,
+   "score": 1.17,
    "sources": [
     "trends"
    ],
    "streak_days": 2,
    "days_seen": 2,
-   "trend": "持平",
-   "suggested_type": "懶人包 / 知識科普",
-   "rank": 62
-  },
-  {
-   "topic": "張麗善",
-   "score": 1.27,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 3,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 63
-  },
-  {
-   "topic": "酒鬼女神的酒詭",
-   "score": 1.26,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 7,
-   "days_seen": 7,
    "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 64
-  },
-  {
-   "topic": "胡锦涛",
-   "score": 1.2,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 3,
-   "days_seen": 3,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 65
   },
   {
-   "topic": "納坦雅胡連文件夾都沒留！以色列新政府傻眼",
-   "score": 1.19,
-   "sources": [
-    "news"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "持平",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 66
-  },
-  {
-   "topic": "2026年WTT总决赛",
-   "score": 1.08,
+   "topic": "空枪",
+   "score": 1.16,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 4,
-   "days_seen": 4,
+   "streak_days": 2,
+   "days_seen": 8,
    "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 66
+  },
+  {
+   "topic": "鄭朝方",
+   "score": 1.13,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 2,
+   "days_seen": 2,
+   "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 67
   },
   {
-   "topic": "何猷君",
-   "score": 1.06,
+   "topic": "胡锦涛",
+   "score": 1.08,
    "sources": [
     "wikipedia"
    ],
@@ -833,67 +833,57 @@
    "rank": 68
   },
   {
-   "topic": "霍啟剛",
-   "score": 1.05,
+   "topic": "納坦雅胡連文件夾都沒留！以色列新政府傻眼",
+   "score": 1.07,
    "sources": [
-    "wikipedia"
+    "news"
    ],
-   "streak_days": 1,
-   "days_seen": 5,
+   "streak_days": 2,
+   "days_seen": 2,
    "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
+   "suggested_type": "故事解說 / 懶人包",
    "rank": 69
   },
   {
-   "topic": "女神配對計劃2",
-   "score": 1.02,
+   "topic": "何欣純首波小內閣出爐 中央人才入府、跨藍綠攬才、28歲掌新聞局",
+   "score": 1.04,
    "sources": [
+    "news",
+    "wikipedia"
+   ],
+   "streak_days": 1,
+   "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
+   "rank": 70
+  },
+  {
+   "topic": "張嘉郡",
+   "score": 0.99,
+   "sources": [
+    "news",
     "wikipedia"
    ],
    "streak_days": 2,
    "days_seen": 2,
    "trend": "下降",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 70
-  },
-  {
-   "topic": "陳狄克",
-   "score": 1.02,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
+   "suggested_type": "故事解說 / 懶人包",
    "rank": 71
   },
   {
-   "topic": "唐華",
-   "score": 1.01,
+   "topic": "何猷君",
+   "score": 0.95,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 2,
-   "days_seen": 2,
+   "streak_days": 3,
+   "days_seen": 3,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 72
   },
   {
-   "topic": "陈良宇",
-   "score": 0.99,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 73
-  },
-  {
-   "topic": "布朗尼·詹姆斯",
+   "topic": "公牛 對 活塞",
    "score": 0.95,
    "sources": [
     "trends"
@@ -902,10 +892,10 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "懶人包 / 知識科普",
-   "rank": 74
+   "rank": 73
   },
   {
-   "topic": "寒流發威18縣市低溫特報 台中以北+宜蘭持續10度以下",
+   "topic": "寒流發威！今20縣市低溫特報 富貴角、嘉義僅7.8度",
    "score": 0.95,
    "sources": [
     "news"
@@ -914,23 +904,34 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
+   "rank": 74
+  },
+  {
+   "topic": "2026年世界羽聯世界巡迴賽總決賽",
+   "score": 0.94,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 3,
+   "days_seen": 3,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 75
   },
   {
-   "topic": "中國男單史上最慘！世界前10竟剩一哥王楚欽　林昀儒最新排名出爐",
-   "score": 0.93,
+   "topic": "霍啟剛",
+   "score": 0.94,
    "sources": [
-    "news",
-    "trends"
+    "wikipedia"
    ],
    "streak_days": 1,
-   "days_seen": 2,
+   "days_seen": 5,
    "trend": "下降",
-   "suggested_type": "故事解說 / 懶人包",
+   "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 76
   },
   {
-   "topic": "福原 愛",
+   "topic": "投資",
    "score": 0.93,
    "sources": [
     "trends"
@@ -942,7 +943,7 @@
    "rank": 77
   },
   {
-   "topic": "獨家》2藍委預算提案竟鬧「雙胞胎」！相似度100％全文曝光",
+   "topic": "盧秀燕喊國民黨重返執政：我走在藍白合正確路上",
    "score": 0.93,
    "sources": [
     "news"
@@ -954,19 +955,43 @@
    "rank": 78
   },
   {
-   "topic": "Punch (猴子)",
-   "score": 0.91,
+   "topic": "女神配對計劃2",
+   "score": 0.92,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 4,
-   "days_seen": 4,
+   "streak_days": 2,
+   "days_seen": 2,
    "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
    "rank": 79
   },
   {
-   "topic": "vj·埃奇庫姆",
+   "topic": "陳狄克",
+   "score": 0.92,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 2,
+   "days_seen": 2,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 80
+  },
+  {
+   "topic": "唐華",
+   "score": 0.91,
+   "sources": [
+    "wikipedia"
+   ],
+   "streak_days": 2,
+   "days_seen": 2,
+   "trend": "下降",
+   "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 81
+  },
+  {
+   "topic": "獨行俠 對 太陽",
    "score": 0.91,
    "sources": [
     "trends"
@@ -975,96 +1000,83 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "懶人包 / 知識科普",
-   "rank": 80
-  },
-  {
-   "topic": "花蓮縣長選舉重新計票作業完成張峻陣營將提選舉無效訴訟| 政治",
-   "score": 0.89,
-   "sources": [
-    "news",
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 2,
-   "trend": "下降",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 81
-  },
-  {
-   "topic": "華星光",
-   "score": 0.89,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 2,
-   "trend": "下降",
-   "suggested_type": "懶人包 / 知識科普",
    "rank": 82
   },
   {
-   "topic": "鄭亨敦",
-   "score": 0.89,
+   "topic": "2028國民黨誰來戰總統？黃光芹爆內幕：這一大咖應該會出來",
+   "score": 0.91,
    "sources": [
-    "news",
-    "trends"
+    "news"
    ],
    "streak_days": 1,
    "days_seen": 1,
-   "trend": "下降",
+   "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
    "rank": 83
   },
   {
-   "topic": "大 樂 透 開獎",
-   "score": 0.89,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
-   "rank": 84
-  },
-  {
-   "topic": "劉北元",
-   "score": 0.89,
+   "topic": "酒鬼女神的酒詭",
+   "score": 0.9,
    "sources": [
     "wikipedia"
    ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
+   "streak_days": 6,
+   "days_seen": 6,
+   "trend": "下降",
    "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 84
+  },
+  {
+   "topic": "王美惠",
+   "score": 0.89,
+   "sources": [
+    "trends",
+    "wikipedia"
+   ],
+   "streak_days": 1,
+   "days_seen": 2,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 85
   },
   {
-   "topic": "侯友宜避談退休 留2028伏筆",
+   "topic": "陈良宇",
    "score": 0.89,
-   "sources": [
-    "news"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 86
-  },
-  {
-   "topic": "劉德華",
-   "score": 0.87,
    "sources": [
     "wikipedia"
    ],
    "streak_days": 2,
-   "days_seen": 4,
-   "trend": "持平",
+   "days_seen": 2,
+   "trend": "上升",
    "suggested_type": "歷史冷知識 / 知識科普",
+   "rank": 86
+  },
+  {
+   "topic": "伊能靜",
+   "score": 0.89,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 87
   },
   {
-   "topic": "奧美",
+   "topic": "促成社會平等 性平講師諶淑婷：從母姓是家庭裡的性別實踐",
+   "score": 0.89,
+   "sources": [
+    "news"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
+   "rank": 88
+  },
+  {
+   "topic": "魔術 對 暴龍",
    "score": 0.87,
    "sources": [
     "trends"
@@ -1073,10 +1085,10 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "懶人包 / 知識科普",
-   "rank": 88
+   "rank": 89
   },
   {
-   "topic": "正副議長選舉「全台4起違紀」　民進黨重申兩原則：一律開除黨籍處分",
+   "topic": "川普考慮對古巴動武！美軍有大動作",
    "score": 0.87,
    "sources": [
     "news"
@@ -1085,34 +1097,23 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
-   "rank": 89
-  },
-  {
-   "topic": "台中國際會展中心",
-   "score": 0.85,
-   "sources": [
-    "trends"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "懶人包 / 知識科普",
    "rank": 90
   },
   {
-   "topic": "今全台急凍恐寒流達標探6度極端低溫 吳德榮：跨年元旦又迎強冷空氣",
-   "score": 0.85,
+   "topic": "林姿妙與2子涉信大弊案！新科議員兒遭聲押　她偵訊中被緊急送醫",
+   "score": 0.86,
    "sources": [
-    "news"
+    "news",
+    "wikipedia"
    ],
    "streak_days": 1,
-   "days_seen": 1,
+   "days_seen": 2,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
    "rank": 91
   },
   {
-   "topic": "張以理",
+   "topic": "布朗尼·詹姆斯",
    "score": 0.85,
    "sources": [
     "trends"
@@ -1124,19 +1125,7 @@
    "rank": 92
   },
   {
-   "topic": "长津湖战役",
-   "score": 0.85,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 1,
-   "days_seen": 1,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 93
-  },
-  {
-   "topic": "全國普發一萬元最新進度！2縣市加碼「最高領16000元」，財政部登記、ATM 郵局領取時間一次看懂",
+   "topic": "寒流發威18縣市低溫特報 台中以北+宜蘭持續10度以下",
    "score": 0.85,
    "sources": [
     "news"
@@ -1145,34 +1134,47 @@
    "days_seen": 1,
    "trend": "上升",
    "suggested_type": "故事解說 / 懶人包",
+   "rank": 93
+  },
+  {
+   "topic": "股息",
+   "score": 0.85,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
    "rank": 94
   },
   {
-   "topic": "張景淳",
-   "score": 0.83,
-   "sources": [
-    "wikipedia"
-   ],
-   "streak_days": 2,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "歷史冷知識 / 知識科普",
-   "rank": 95
-  },
-  {
-   "topic": "不是情侶吵架！男大生撞三重馳援警車亡　真相曝：「5分鐘狂接5通報案」",
-   "score": 0.83,
+   "topic": "耶誕停火結束70分鐘！俄軍飛彈無人機狂轟烏克蘭10地 元旦前恐大空襲",
+   "score": 0.85,
    "sources": [
     "news"
    ],
    "streak_days": 1,
    "days_seen": 1,
    "trend": "上升",
+   "suggested_type": "故事解說 / 懶人包",
+   "rank": 95
+  },
+  {
+   "topic": "中國男單史上最慘！世界前10竟剩一哥王楚欽　林昀儒最新排名出爐",
+   "score": 0.84,
+   "sources": [
+    "news",
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 2,
+   "trend": "下降",
    "suggested_type": "故事解說 / 懶人包",
    "rank": 96
   },
   {
-   "topic": "三星 galaxy 系列",
+   "topic": "福原 愛",
    "score": 0.83,
    "sources": [
     "trends"
@@ -1184,7 +1186,7 @@
    "rank": 97
   },
   {
-   "topic": "彰化議會爆冷變天！藍營整合破局「藍綠配」奪正副議長 國民黨主委請辭",
+   "topic": "獨家》2藍委預算提案竟鬧「雙胞胎」！相似度100％全文曝光",
    "score": 0.83,
    "sources": [
     "news"
@@ -1196,27 +1198,26 @@
    "rank": 98
   },
   {
-   "topic": "盧秀燕不是藍營共主！37年老友秦慧珠超焦慮",
-   "score": 0.81,
-   "sources": [
-    "news",
-    "wikipedia"
-   ],
-   "streak_days": 1,
-   "days_seen": 2,
-   "trend": "上升",
-   "suggested_type": "故事解說 / 懶人包",
-   "rank": 99
-  },
-  {
-   "topic": "灰熊 對 熱火",
-   "score": 0.81,
+   "topic": "散戶",
+   "score": 0.83,
    "sources": [
     "trends"
    ],
    "streak_days": 1,
-   "days_seen": 2,
-   "trend": "下降",
+   "days_seen": 1,
+   "trend": "上升",
+   "suggested_type": "懶人包 / 知識科普",
+   "rank": 99
+  },
+  {
+   "topic": "vj·埃奇庫姆",
+   "score": 0.82,
+   "sources": [
+    "trends"
+   ],
+   "streak_days": 1,
+   "days_seen": 1,
+   "trend": "上升",
    "suggested_type": "懶人包 / 知識科普",
    "rank": 100
   }
