@@ -1,0 +1,475 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "source": "trends",
+   "rank": 1,
+   "title": "章孝嚴"
+  },
+  {
+   "source": "trends",
+   "rank": 2,
+   "title": "高盛"
+  },
+  {
+   "source": "trends",
+   "rank": 3,
+   "title": "火箭 對 獨行俠"
+  },
+  {
+   "source": "trends",
+   "rank": 4,
+   "title": "活塞 對 魔術"
+  },
+  {
+   "source": "trends",
+   "rank": 5,
+   "title": "ja'kobi gillespie"
+  },
+  {
+   "source": "trends",
+   "rank": 6,
+   "title": "暴龍 對 快艇"
+  },
+  {
+   "source": "trends",
+   "rank": 7,
+   "title": "公鹿 對 76人"
+  },
+  {
+   "source": "trends",
+   "rank": 8,
+   "title": "暫停 交易"
+  },
+  {
+   "source": "trends",
+   "rank": 9,
+   "title": "家家"
+  },
+  {
+   "source": "trends",
+   "rank": 10,
+   "title": "水冷"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 1,
+   "title": "N221/222次列车"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 2,
+   "title": "PlentyOfFish"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 3,
+   "title": "任志强批评党媒姓党事件"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 4,
+   "title": "魔星傳奇"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 5,
+   "title": "Template:萬曆十年壬午科河南鄉試榜"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 6,
+   "title": "金馬獎年度臺灣傑出電影工作者"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 7,
+   "title": "卡路士·伊度亞度·費拉利"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 8,
+   "title": "劉方慈"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 9,
+   "title": "林宜瑾"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 10,
+   "title": "崔叡娜"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 11,
+   "title": "第77回NHK紅白歌合戰"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 12,
+   "title": "南大碎尸案"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 13,
+   "title": "5566"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 14,
+   "title": "谭秦东事件"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 15,
+   "title": "告五人"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 16,
+   "title": "劉香慈"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 17,
+   "title": "鄭崇華"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 18,
+   "title": "孫淑媚"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 19,
+   "title": "警是個大佬"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 20,
+   "title": "跨年"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 21,
+   "title": "鸿茅药酒"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 22,
+   "title": "NHK红白歌会"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 23,
+   "title": "兰香如故"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 24,
+   "title": "A-Lin"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 25,
+   "title": "FLOW (樂團)"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 26,
+   "title": "BESTie"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 27,
+   "title": "TRASH樂團"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 28,
+   "title": "吳傑莊"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 29,
+   "title": "习近平"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 30,
+   "title": "盧廣仲"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 31,
+   "title": "紫色大丽花"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 32,
+   "title": "夢響年代"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 33,
+   "title": "六四事件"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 34,
+   "title": "吳敦義"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 35,
+   "title": "新聊斋"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 36,
+   "title": "韋禮安"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 37,
+   "title": "孫盛希"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 38,
+   "title": "頌樂"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 39,
+   "title": "麋先生"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 40,
+   "title": "復仇者聯盟：末日崛起"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 41,
+   "title": "八三夭"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 42,
+   "title": "張惠春"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 43,
+   "title": "幻藍小熊"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 44,
+   "title": "畢書盡"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 45,
+   "title": "十二顆葡萄"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 46,
+   "title": "玖壹壹"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 47,
+   "title": "戴愛玲"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 48,
+   "title": "王義川"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 49,
+   "title": "理想混蛋"
+  },
+  {
+   "source": "wikipedia",
+   "rank": 50,
+   "title": "陈靖可"
+  },
+  {
+   "source": "news",
+   "rank": 1,
+   "title": "川普宣布攻擊伊朗！撂重話警告 敢打區域能源設施就摧毀經濟"
+  },
+  {
+   "source": "news",
+   "rank": 2,
+   "title": "冰箱門關不了！冷氣團發威今晨最低9.1°C 「這天起」更冷探7°C地區曝"
+  },
+  {
+   "source": "news",
+   "rank": 3,
+   "title": "獨家》再次突破中共封鎖 蕭美琴訪奧地利今返台"
+  },
+  {
+   "source": "news",
+   "rank": 4,
+   "title": "市長卸任7天！黃敏惠被點名出戰嘉市立委補選　本人發聲：有需要我都在"
+  },
+  {
+   "source": "news",
+   "rank": 5,
+   "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼"
+  },
+  {
+   "source": "news",
+   "rank": 6,
+   "title": "習近平對台語氣轉軟藏玄機？矢板明夫示警：2027有3大變數"
+  },
+  {
+   "source": "news",
+   "rank": 7,
+   "title": "賴總統下令研議水庫光電板要搬家 網紅陳沂質疑「沒錯幹嘛移？」"
+  },
+  {
+   "source": "news",
+   "rank": 8,
+   "title": "賴清德元旦喊：「死刑會執行」！殉職警凃二姊回應了"
+  },
+  {
+   "source": "news",
+   "rank": 9,
+   "title": "確定了！黃敏惠、魏平政入列 藍營8席立委補選布局出爐"
+  },
+  {
+   "source": "news",
+   "rank": 10,
+   "title": "蔣萬安回應兩蔣火化安葬 陳水扁轟有何資格說話：不然來驗DNA | 政治快訊 | 要聞"
+  },
+  {
+   "source": "news",
+   "rank": 11,
+   "title": "北京揚言反制！川普簽新法：中國汽車恐2042年前難進美國"
+  },
+  {
+   "source": "news",
+   "rank": 12,
+   "title": "印控克什米爾雪崩：古雷茲村莊遭雪崩掩埋造成嚴重傷亡"
+  },
+  {
+   "source": "news",
+   "rank": 13,
+   "title": "專家認川普在台灣議題上玩火：真正動搖台海嚇阻的，不是空襲古巴，而是白宮的退讓訊號"
+  },
+  {
+   "source": "news",
+   "rank": 14,
+   "title": "百萬人時報廣場跨年 台灣遊客完成「人生清單」：辛苦但回憶無價"
+  },
+  {
+   "source": "news",
+   "rank": 15,
+   "title": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力"
+  },
+  {
+   "source": "news",
+   "rank": 16,
+   "title": "股民注意了！「這大廠」1月4日起暫停交易 重大事項待公布"
+  },
+  {
+   "source": "news",
+   "rank": 17,
+   "title": "2027房價將迎起跌點？專家揭3大重災區別急接刀：最佳買點落這2個月"
+  },
+  {
+   "source": "news",
+   "rank": 18,
+   "title": "馬斯克終於秀出第三代人形機器人 Optimus！會踢足球、搬沙發，工程師揭訓練祕辛"
+  },
+  {
+   "source": "news",
+   "rank": 19,
+   "title": "【電玩瘋】838 集 2027 年 Switch 主機 13 款期待遊戲《The Duskbloods》《星之卡比 躍然世界》等"
+  },
+  {
+   "source": "news",
+   "rank": 20,
+   "title": "《劍道仙域M》上古神話、山海經、西遊、封神全新仙俠修行之旅放置掛機+刷裝玩法| 登入爽拿6480好康| 培養專屬劍靈探索仙緣在各大宗門勢力交鋒的仙域中磨礪修為斬妖屠龍問鼎劍道巔峰"
+  },
+  {
+   "source": "news",
+   "rank": 21,
+   "title": "川普跨年盛會！金寶董座許介立現身海湖莊園- 股市爆料同學會"
+  },
+  {
+   "source": "news",
+   "rank": 22,
+   "title": "預算萬元筆電「4GB記憶體」夠用嗎？過來人狂勸：會很痛苦"
+  },
+  {
+   "source": "news",
+   "rank": 23,
+   "title": "歌壇傳奇陳淑樺還會回來嗎？ 父親罕見鬆口吐實情"
+  },
+  {
+   "source": "news",
+   "rank": 24,
+   "title": "五月天阿信赴陸唱跨年再遭疑「假唱」！網見「嘴型對不上」本人凌晨發聲"
+  },
+  {
+   "source": "news",
+   "rank": 25,
+   "title": "李珠珢元旦突放閃！發文「我在妳家樓下」：有點想你 甜蜜互動閃翻網友"
+  },
+  {
+   "source": "news",
+   "rank": 26,
+   "title": "2027大翻身！「3星座」事業運超強 第一名有望升遷、接大案"
+  },
+  {
+   "source": "news",
+   "rank": 27,
+   "title": "NBA》勇士總經理痛批KP 簽約卻不履行義務很糟糕"
+  },
+  {
+   "source": "news",
+   "rank": 28,
+   "title": "中職》元旦公布口號 台鋼喊出「焠變雄鷹」"
+  },
+  {
+   "source": "news",
+   "rank": 29,
+   "title": "MLB》大谷翔平只能排第5！卡牌鑑定量「皮神」皮卡丘稱霸"
+  },
+  {
+   "source": "news",
+   "rank": 30,
+   "title": "棒球｜中華隊注意！日本隊監督暗示12強賽恐大量徵召軟銀鷹球員：好手多到傷腦筋"
+  },
+  {
+   "source": "news",
+   "rank": 31,
+   "title": "紅肉加工品成隱形殺手 印度官方研究揭大腸直腸癌年增最高4% - 商傳媒"
+  },
+  {
+   "source": "news",
+   "rank": 32,
+   "title": "全球健康老化差距拉大 各國疾病負擔年齡落差達35歲"
+  },
+  {
+   "source": "news",
+   "rank": 33,
+   "title": "MCL淋巴瘤一線無化療新突破 標靶組合四年無惡化存活率達62% - 商傳媒"
+  },
+  {
+   "source": "news",
+   "rank": 34,
+   "title": "了解蜂窩性組織炎！小腿腫痛未必是蜂窩組織炎 哪些疾病症狀相似？"
+  }
+ ]
+}
